@@ -1,187 +1,138 @@
-# 👋 Hey, I'm Nathin A N!
+\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F766E&height=8&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:2563EB,100:0F766E\&height=8\&section=header)" width="100%" />
 
-### 🚀 Java Full Stack Developer | Software Developer | Tech Enthusiast
+# NATHIN A N
 
-**Turning ideas into scalable, user-friendly software solutions.**
+### Software Developer | Java Full Stack Developer
 
-<br/>
+*Building ideas into practical digital solutions.*
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-000000?style=for-the-badge)](https://portfolio-snowy-two-30.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nathin-a-n-51b2852a5/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Nathin78)
-[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathinan30115@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Building+Real-World+Applications;Always+Learning+Something+New!" />
 
-</div>
+\
+
+
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+### \<img src="[https://img.shields.io/badge/01-2563EB?style=flat-square](https://img.shields.io/badge/01-2563EB?style=flat-square)" /> ABOUT ME
 
-Hello! I'm **Nathin A N**, a Computer Science student and aspiring Software Developer passionate about building modern web applications and solving real-world problems through technology.
+Hello! I'm **Nathin A N**, a Computer Science student and aspiring Software Developer passionate about building reliable, scalable and user-friendly applications.
 
-- 💻 Passionate about Java Full Stack Development.
-- 🚀 Developing scalable applications using Java and Spring Boot.
-- 🎨 Interested in creating responsive and interactive user interfaces.
-- 🗄️ Working with relational databases and backend architecture.
-- 🤖 Exploring AI-powered applications and emerging technologies.
-- 🧠 Continuously improving my problem-solving and coding skills.
-- 🎯 Currently preparing for Software Development Engineer opportunities.
-- 🌱 Always curious to learn, build, and innovate.
+I enjoy developing backend systems, creating modern web applications and solving real-world problems through technology.
 
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,c,js,html,css" />
-</p>
-
-### ⚙️ Frameworks & Libraries
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,react,bootstrap" />
-</p>
-
-### 🗄️ Database & Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-### 🔧 Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,postman" />
-</p>
-
-### 📚 Core Computer Science Concepts
-
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
-- REST API Development
-- Authentication & Authorization
-- SQL and Database Design
+- 💻 Focused on **Java Full Stack Development**
+- ⚙️ Backend development using **Java & Spring Boot**
+- 🎨 Frontend development using **HTML, CSS, JavaScript & React**
+- 🗄️ Database management using **MySQL**
+- 🚀 Interested in Software Engineering and AI-powered applications
+- 🎯 Aspiring to become a Software Development Engineer
 
 ---
 
-## 🚀 Featured Projects
+### \<img src="[https://img.shields.io/badge/02-0F766E?style=flat-square](https://img.shields.io/badge/02-0F766E?style=flat-square)" /> TECHNOLOGY STACK
 
-### 1. 🏠 Smart Home Energy Management System
+\<div align="center">
 
-A web-based application designed to monitor and manage household electricity consumption efficiently.
+**PROGRAMMING LANGUAGES**
 
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Spring Security, JWT.
+\<img src="[https://skillicons.dev/icons?i=java,cpp,c,js](https://skillicons.dev/icons?i=java,cpp,c,js)" />
 
-**Key Features:**
-- User and Admin authentication.
-- Real-time energy consumption dashboard.
-- Smart device ON/OFF management.
-- Daily, weekly, and monthly usage analytics.
-- Energy-saving recommendations.
-- Admin dashboard for managing users and devices.
+**FRONTEND & BACKEND**
 
-🔗 **[View Project on GitHub](https://github.com/Nathin78/Smart-Home-Energy-Management-System)**
+\<img src="[https://skillicons.dev/icons?i=html,css,react,spring,bootstrap](https://skillicons.dev/icons?i=html,css,react,spring,bootstrap)" />
 
-### 2. 📍 Smart Location-Based Attendance System
+**DATABASE & TOOLS**
 
-A location-based attendance management application that uses geographical coordinates to validate attendance.
+\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman)" />
 
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Geolocation API.
-
-**Key Features:**
-- GPS-based attendance verification.
-- Location radius validation.
-- Secure check-in and check-out.
-- Attendance history and reports.
-- Admin dashboard and attendance management.
-
-### 3. 🛡️ Smart Tourist Safety Monitoring & Incident Response System
-
-A software solution focused on tourist safety monitoring and incident response management.
-
-**Technologies:** Web Development, Backend Development, Database Management.
-
-**Key Features:**
-- Tourist safety monitoring.
-- Incident reporting and management.
-- Centralized information management.
-- Emergency response support.
-
-🔗 **[View Project on GitHub](https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System)**
+\</div>
 
 ---
 
-## 📊 GitHub Statistics
+### \<img src="[https://img.shields.io/badge/03-7C3AED?style=flat-square](https://img.shields.io/badge/03-7C3AED?style=flat-square)" /> FEATURED PROJECTS
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nathin78&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+#### 🏠 Smart Home Energy Management
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathin78&layout=compact&theme=tokyonight&hide_border=true" />
+A full-stack application for monitoring household electricity consumption and managing smart devices.
 
-<br/><br/>
+**Features**
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true" />
+- Energy consumption dashboard
+- Device ON/OFF management
+- Usage analytics and alerts
+- User/Admin authentication
+- Energy-saving suggestions
 
-</div>
+**Stack**
+
+`JAVA` `SPRING BOOT` `MYSQL` `JWT`
+
+[↗ View Repository](https://github.com/Nathin78/Smart-Home-Energy-Management-System)
+
+\</td>
+\<td width="50%" valign="top">
+
+#### 📍 Location-Based Attendance
+
+A geographical location-based attendance management solution for campus and office environments.
+
+**Features**
+
+- GPS-based verification
+- Attendance radius validation
+- Check-in and check-out
+- Attendance history
+- Admin dashboard
+
+**Stack**
+
+`JAVA` `SPRING BOOT` `MYSQL` `JAVASCRIPT`
+
+\</td> \</tr> \<tr> \<td colspan="2" valign="top">
+
+#### 🛡️ Smart Tourist Safety Monitoring & Incident Response System
+
+A web-based solution focused on tourist safety monitoring, incident reporting and centralized incident management.
+
+**Stack:** Web Development · Backend Development · Database Management
+
+[↗ View Repository](https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System)
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🐍 Contribution Activity
+### \<img src="[https://img.shields.io/badge/04-2563EB?style=flat-square](https://img.shields.io/badge/04-2563EB?style=flat-square)" /> CURRENT FOCUS
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Nathin78/Nathin78/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-## 🎯 Current Goals
-
-- [x] Learn Java Programming.
-- [x] Develop Full Stack Applications.
-- [ ] Master Spring Boot and REST API Development.
-- [ ] Improve Data Structures and Algorithms.
-- [ ] Explore AI and Machine Learning Integration.
-- [ ] Build and deploy industry-level projects.
-- [ ] Secure a Software Developer / SDE opportunity.
+| AREA            | FOCUS                    |
+| :-------------- | :----------------------- |
+| Backend         | Spring Boot & REST APIs  |
+| Frontend        | React & Responsive UI    |
+| Database        | MySQL & SQL              |
+| Problem Solving | Java & DSA               |
+| Career          | Software Developer / SDE |
 
 ---
 
-## 🤝 Let's Connect!
+\<div align="center">
 
-I'm always interested in connecting with developers, collaborating on projects, exploring new technologies, and discussing exciting opportunities.
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:2563EB&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:0F766E,100:2563EB\&height=8\&section=footer)" width="100%" />
 
-<div align="center">
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-<a href="https://portfolio-snowy-two-30.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Now-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
+[Portfolio](https://portfolio-snowy-two-30.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nathin-a-n-51b2852a5/) · [Contact](mailto\:nathinan30115@gmail.com)
 
-<a href="https://www.linkedin.com/in/nathin-a-n-51b2852a5/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin" />
-</a>
+**NATHIN A N**
 
-<a href="mailto:nathinan30115@gmail.com">
-<img src="https://img.shields.io/badge/Email-Drop_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<sub>Designed with curiosity. Developed with passion.\</sub>
 
-<br/><br/>
-
-### 💡 "Code. Learn. Build. Repeat."
-
-⭐ If you find my projects interesting, don't forget to star my repositories!
-
-**Thanks for visiting my GitHub profile!**
-
-</div>
+\</div>
