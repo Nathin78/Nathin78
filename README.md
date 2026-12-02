@@ -203,7 +203,7 @@ A collection of Java programming exercises and coding challenges to improve prob
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Nathin78/Nathin78/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/Nathin78/Nathin78/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
