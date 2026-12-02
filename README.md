@@ -185,17 +185,27 @@ A collection of Java programming exercises and coding challenges to improve prob
 
 ---
 
+
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nathin78&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=9C27B0&text_color=FFFFFF"/>
+<img width="90%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nathin78&theme=tokyonight"
+alt="GitHub Profile Summary"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathin78&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=9C27B0&currStreakLabel=00D9FF"/>
+<img width="45%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nathin78&theme=tokyonight"
+alt="Top Languages"/>
+
+<img width="45%"
+src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true"
+alt="GitHub Streak"/>
 
 </div>
+
 
 ---
 
