@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Java+Full+Stack+Developer;Spring+Boot+%7C+MySQL+%7C+React;Building+Real-World+Projects;Always+Learning+and+Growing!" />
 
 <p>
-<a href="https://github.com/Nathin78">
+
 <img src="https://img.shields.io/badge/GitHub-Nathin78-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://www.linkedin.com/in/nathin-a-n-51b2852a5/">
