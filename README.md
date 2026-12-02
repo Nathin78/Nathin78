@@ -1,153 +1,240 @@
-# 👋 Hi, I'm Nathin A N
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Aspiring+Software+Engineer;Spring+Boot+%7C+React+%7C+MySQL;Building+Solutions+Through+Code" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:536DFE,100:9C27B0&height=200&section=header&text=NATHIN%20A%20N&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=16"/>
 
-### 💻 Aspiring Software Developer | Java Full Stack Developer
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Java+Full+Stack+Developer;Spring+Boot+%7C+MySQL+%7C+React;Building+Real-World+Projects;Always+Learning+and+Growing!" />
 
-*Passionate about building practical applications and solving real-world problems through technology.*
+<p>
+<a href="https://github.com/Nathin78">
+<img src="https://img.shields.io/badge/GitHub-Nathin78-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/nathin-a-n-51b2852a5/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:nathinan30115@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nathin78-black?style=for-the-badge&logo=github)](https://github.com/Nathin78)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nathin-a-n-51b2852a5/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel)](https://portfolio-snowy-two-30.vercel.app/)
+<img src="https://komarev.com/ghpvc/?username=Nathin78&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+<h2 align="center">💫 ABOUT ME</h2>
 
-Hello! I'm **Nathin A N**, a Computer Science student and aspiring Software Developer.
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+👋 Hello! I'm **Nathin A N**, an aspiring Software Developer passionate about creating innovative software applications.
 
 - 💻 Interested in Java Full Stack Development.
-- ☕ Developing backend applications using Java and Spring Boot.
-- 🌐 Building responsive web applications.
-- 🗄️ Working with MySQL and relational databases.
+- ☕ Working with Java and Spring Boot.
+- 🌐 Developing responsive web applications.
+- 🗄️ Interested in MySQL and Database Management.
 - 🧠 Practicing Data Structures and Algorithms.
-- 🚀 Exploring new technologies and developing real-world projects.
-- 🎯 My goal is to become a skilled Software Development Engineer.
+- 🚀 Building real-world software projects.
+- 🎯 Aspiring to become a Software Development Engineer.
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Technical Skills
+<h2 align="center">⚡ TECHNICAL SKILLS</h2>
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,c,js" />
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,cpp,c,js&theme=dark"/>
 </p>
 
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark"/>
 </p>
 
-### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=java,spring" />
+<h3 align="center">Backend Development</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=spring,java&theme=dark"/>
 </p>
 
-### Database & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman" />
+<h3 align="center">Database & Tools</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman&theme=dark"/>
 </p>
 
 ---
 
-## 💡 Featured Projects
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-### 🏠 1. Smart Home Energy Management System
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A full-stack web application designed to monitor household electricity consumption and manage smart home devices.
+<h3 align="center">🏠 Smart Home Energy Management System</h3>
 
-**Key Features:**
-- Energy consumption monitoring dashboard.
-- Smart device ON/OFF management.
-- Daily, weekly and monthly usage analytics.
+<p align="center">
+<img src="https://img.shields.io/badge/Java-Spring%20Boot-orange?style=flat-square"/>
+<img src="https://img.shields.io/badge/Database-MySQL-blue?style=flat-square"/>
+</p>
+
+A smart home application for monitoring electricity consumption and controlling home appliances.
+
+**Key Features**
+- Energy consumption dashboard.
+- Smart device ON/OFF control.
+- Daily, weekly and monthly analytics.
 - User and Admin authentication.
-- Energy-saving recommendations and alerts.
+- Energy-saving recommendations.
 
-**Technologies:** Java, Spring Boot, MySQL, JavaScript, JWT.
+<p align="center">
+<a href="https://github.com/Nathin78/Smart-Home-Energy-Management-System">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
-🔗 [View Project](https://github.com/Nathin78/Smart-Home-Energy-Management-System)
+</td>
+<td width="50%" valign="top">
 
-### 📍 2. Smart Attendance System Using Geo-Location
+<h3 align="center">📍 Smart Attendance System</h3>
 
-A location-based attendance management system designed for educational institutions and workplaces.
+<p align="center">
+<img src="https://img.shields.io/badge/Java-Spring%20Boot-orange?style=flat-square"/>
+<img src="https://img.shields.io/badge/Database-MySQL-blue?style=flat-square"/>
+</p>
 
-**Key Features:**
+A location-based attendance management system for educational institutions and workplaces.
+
+**Key Features**
 - GPS-based location verification.
-- Location radius validation.
-- Check-in and check-out functionality.
-- Attendance history and reports.
-- Admin dashboard.
+- Geofencing and radius validation.
+- Check-in and check-out.
+- Attendance history.
+- Admin dashboard and reports.
 
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript.
+<p align="center">
+<a href="https://github.com/Nathin78/Smart-Attendance-System-Using-Geo-Location-System">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
-🔗 [View Project](https://github.com/Nathin78/Smart-Attendance-System-Using-Geo-Location-System)
+</td>
+</tr>
 
-### 🛡️ 3. Smart Tourist Safety Monitoring & Incident Response System
+<tr>
+<td width="50%" valign="top">
 
-A web-based application focused on tourist safety, incident reporting and centralized incident management.
+<h3 align="center">🛡️ Smart Tourist Safety Monitoring</h3>
 
-**Technologies:** Web Development, JavaScript, Backend Development, Database Management.
+A web-based application designed for tourist safety monitoring, incident reporting and response management.
 
-🔗 [View Project](https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System)
+**Key Features**
+- Tourist safety monitoring.
+- Incident reporting.
+- Incident response management.
+- Centralized information system.
 
-### 💻 4. Java Practice & Problem Solving
+<p align="center">
+<a href="https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9C27B0?style=for-the-badge&logo=github"/>
+</a>
+</p>
 
-Practicing Java programming, logical thinking, coding challenges and problem-solving techniques.
+</td>
+<td width="50%" valign="top">
 
-🔗 [View Repository](https://github.com/Nathin78/java-practice-code)
+<h3 align="center">💻 Java Coding Practice</h3>
+
+A collection of Java programming exercises and coding challenges to improve problem-solving and logical thinking.
+
+**Topics**
+- Arrays and Strings.
+- OOP Concepts.
+- Collections Framework.
+- HashMap and HashSet.
+- Coding challenges and algorithms.
+
+<p align="center">
+<a href="https://github.com/Nathin78">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-9C27B0?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📚 Currently Learning
+<h2 align="center">📚 CURRENTLY LEARNING</h2>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Java-Advanced-orange?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-Learning-6DB33F?style=for-the-badge&logo=springboot"/>
+<img src="https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/SQL-Practice-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/DSA-Practice-purple?style=for-the-badge"/>
+</p>
 
 - Advanced Java Programming
-- Spring Boot and REST API Development
-- React.js
+- REST API Development
+- Spring Boot and Hibernate
+- React.js and Frontend Development
 - SQL and Database Management
 - Data Structures and Algorithms
-- Object-Oriented Programming
-- Software Development Best Practices
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nathin78&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nathin78&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=9C27B0&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathin78&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathin78&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=9C27B0&currStreakLabel=00D9FF"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
 <div align="center">
 
-📧 **Email:** nathinan30115@gmail.com
-
-💼 **LinkedIn:** [Nathin A N](https://www.linkedin.com/in/nathin-a-n-51b2852a5/)
-
-🌐 **Portfolio:** [Visit My Portfolio](https://portfolio-snowy-two-30.vercel.app/)
-
-🐙 **GitHub:** [@Nathin78](https://github.com/Nathin78)
+<img src="https://raw.githubusercontent.com/Nathin78/Nathin78/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 
 </div>
 
 ---
 
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
 <div align="center">
 
-### 💻 "Code. Learn. Build. Improve. Repeat."
+<a href="https://github.com/Nathin78">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/nathin-a-n-51b2852a5/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:nathinan30115@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://portfolio-snowy-two-30.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💬 "Code. Learn. Build. Innovate. Repeat."
 
 ⭐ Thanks for visiting my GitHub profile!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:536DFE,100:9C27B0&height=120&section=footer"/>
 
 </div>
