@@ -1,138 +1,153 @@
-\<div align="center">
+# 👋 Hi, I'm Nathin A N
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F766E&height=8&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:2563EB,100:0F766E\&height=8\&section=header)" width="100%" />
+<div align="center">
 
-# NATHIN A N
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Aspiring+Software+Engineer;Spring+Boot+%7C+React+%7C+MySQL;Building+Solutions+Through+Code" />
 
-### Software Developer | Java Full Stack Developer
+### 💻 Aspiring Software Developer | Java Full Stack Developer
 
-*Building ideas into practical digital solutions.*
+*Passionate about building practical applications and solving real-world problems through technology.*
 
+[![GitHub](https://img.shields.io/badge/GitHub-Nathin78-black?style=for-the-badge&logo=github)](https://github.com/Nathin78)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nathin-a-n-51b2852a5/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel)](https://portfolio-snowy-two-30.vercel.app/)
 
-
-\
-
-
-\</div>
-
----
-
-### \<img src="[https://img.shields.io/badge/01-2563EB?style=flat-square](https://img.shields.io/badge/01-2563EB?style=flat-square)" /> ABOUT ME
-
-Hello! I'm **Nathin A N**, a Computer Science student and aspiring Software Developer passionate about building reliable, scalable and user-friendly applications.
-
-I enjoy developing backend systems, creating modern web applications and solving real-world problems through technology.
-
-- 💻 Focused on **Java Full Stack Development**
-- ⚙️ Backend development using **Java & Spring Boot**
-- 🎨 Frontend development using **HTML, CSS, JavaScript & React**
-- 🗄️ Database management using **MySQL**
-- 🚀 Interested in Software Engineering and AI-powered applications
-- 🎯 Aspiring to become a Software Development Engineer
+</div>
 
 ---
 
-### \<img src="[https://img.shields.io/badge/02-0F766E?style=flat-square](https://img.shields.io/badge/02-0F766E?style=flat-square)" /> TECHNOLOGY STACK
+## 🚀 About Me
 
-\<div align="center">
+Hello! I'm **Nathin A N**, a Computer Science student and aspiring Software Developer.
 
-**PROGRAMMING LANGUAGES**
-
-\<img src="[https://skillicons.dev/icons?i=java,cpp,c,js](https://skillicons.dev/icons?i=java,cpp,c,js)" />
-
-**FRONTEND & BACKEND**
-
-\<img src="[https://skillicons.dev/icons?i=html,css,react,spring,bootstrap](https://skillicons.dev/icons?i=html,css,react,spring,bootstrap)" />
-
-**DATABASE & TOOLS**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman)" />
-
-\</div>
+- 💻 Interested in Java Full Stack Development.
+- ☕ Developing backend applications using Java and Spring Boot.
+- 🌐 Building responsive web applications.
+- 🗄️ Working with MySQL and relational databases.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Exploring new technologies and developing real-world projects.
+- 🎯 My goal is to become a skilled Software Development Engineer.
 
 ---
 
-### \<img src="[https://img.shields.io/badge/03-7C3AED?style=flat-square](https://img.shields.io/badge/03-7C3AED?style=flat-square)" /> FEATURED PROJECTS
+## 🛠️ Technical Skills
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,c,js" />
+</p>
 
-#### 🏠 Smart Home Energy Management
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+</p>
 
-A full-stack application for monitoring household electricity consumption and managing smart devices.
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring" />
+</p>
 
-**Features**
-
-- Energy consumption dashboard
-- Device ON/OFF management
-- Usage analytics and alerts
-- User/Admin authentication
-- Energy-saving suggestions
-
-**Stack**
-
-`JAVA` `SPRING BOOT` `MYSQL` `JWT`
-
-[↗ View Repository](https://github.com/Nathin78/Smart-Home-Energy-Management-System)
-
-\</td>
-\<td width="50%" valign="top">
-
-#### 📍 Location-Based Attendance
-
-A geographical location-based attendance management solution for campus and office environments.
-
-**Features**
-
-- GPS-based verification
-- Attendance radius validation
-- Check-in and check-out
-- Attendance history
-- Admin dashboard
-
-**Stack**
-
-`JAVA` `SPRING BOOT` `MYSQL` `JAVASCRIPT`
-
-\</td> \</tr> \<tr> \<td colspan="2" valign="top">
-
-#### 🛡️ Smart Tourist Safety Monitoring & Incident Response System
-
-A web-based solution focused on tourist safety monitoring, incident reporting and centralized incident management.
-
-**Stack:** Web Development · Backend Development · Database Management
-
-[↗ View Repository](https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System)
-
-\</td>
-\</tr>
-\</table>
+### Database & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,postman" />
+</p>
 
 ---
 
-### \<img src="[https://img.shields.io/badge/04-2563EB?style=flat-square](https://img.shields.io/badge/04-2563EB?style=flat-square)" /> CURRENT FOCUS
+## 💡 Featured Projects
 
-| AREA            | FOCUS                    |
-| :-------------- | :----------------------- |
-| Backend         | Spring Boot & REST APIs  |
-| Frontend        | React & Responsive UI    |
-| Database        | MySQL & SQL              |
-| Problem Solving | Java & DSA               |
-| Career          | Software Developer / SDE |
+### 🏠 1. Smart Home Energy Management System
+
+A full-stack web application designed to monitor household electricity consumption and manage smart home devices.
+
+**Key Features:**
+- Energy consumption monitoring dashboard.
+- Smart device ON/OFF management.
+- Daily, weekly and monthly usage analytics.
+- User and Admin authentication.
+- Energy-saving recommendations and alerts.
+
+**Technologies:** Java, Spring Boot, MySQL, JavaScript, JWT.
+
+🔗 [View Project](https://github.com/Nathin78/Smart-Home-Energy-Management-System)
+
+### 📍 2. Smart Attendance System Using Geo-Location
+
+A location-based attendance management system designed for educational institutions and workplaces.
+
+**Key Features:**
+- GPS-based location verification.
+- Location radius validation.
+- Check-in and check-out functionality.
+- Attendance history and reports.
+- Admin dashboard.
+
+**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript.
+
+🔗 [View Project](https://github.com/Nathin78/Smart-Attendance-System-Using-Geo-Location-System)
+
+### 🛡️ 3. Smart Tourist Safety Monitoring & Incident Response System
+
+A web-based application focused on tourist safety, incident reporting and centralized incident management.
+
+**Technologies:** Web Development, JavaScript, Backend Development, Database Management.
+
+🔗 [View Project](https://github.com/Nathin78/Smart-Tourist-Safety-Monitoring-Incident-Response-System)
+
+### 💻 4. Java Practice & Problem Solving
+
+Practicing Java programming, logical thinking, coding challenges and problem-solving techniques.
+
+🔗 [View Repository](https://github.com/Nathin78/java-practice-code)
 
 ---
 
-\<div align="center">
+## 📚 Currently Learning
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:2563EB&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:0F766E,100:2563EB\&height=8\&section=footer)" width="100%" />
+- Advanced Java Programming
+- Spring Boot and REST API Development
+- React.js
+- SQL and Database Management
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Software Development Best Practices
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+---
 
-[Portfolio](https://portfolio-snowy-two-30.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nathin-a-n-51b2852a5/) · [Contact](mailto\:nathinan30115@gmail.com)
+## 📊 GitHub Statistics
 
-**NATHIN A N**
+<div align="center">
 
-\<sub>Designed with curiosity. Developed with passion.\</sub>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nathin78&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathin78&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+📧 **Email:** nathinan30115@gmail.com
+
+💼 **LinkedIn:** [Nathin A N](https://www.linkedin.com/in/nathin-a-n-51b2852a5/)
+
+🌐 **Portfolio:** [Visit My Portfolio](https://portfolio-snowy-two-30.vercel.app/)
+
+🐙 **GitHub:** [@Nathin78](https://github.com/Nathin78)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 "Code. Learn. Build. Improve. Repeat."
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
