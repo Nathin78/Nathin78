@@ -186,6 +186,7 @@ A collection of Java programming exercises and coding challenges to improve prob
 ---
 
 
+
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
@@ -200,11 +201,8 @@ alt="GitHub Profile Summary"/>
 src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nathin78&theme=tokyonight"
 alt="Top Languages"/>
 
-<img width="45%"
-src="https://streak-stats.demolab.com?user=Nathin78&theme=tokyonight&hide_border=true"
-alt="GitHub Streak"/>
-
 </div>
+
 
 
 ---
